@@ -39,3 +39,9 @@ description: Výsledky onboardingu sociálních sítí (fáze 8). Čti před ná
 2. **Radek** schválí témata a texty v tabulce.
 3. Claude nahraje příspěvky do Metricoolu jako **koncepty ke schválení**.
 4. **Petr** jedním kliknutím potvrdí naplánování. Bez Petrova potvrzení nic nevyjde.
+
+## Community management (Petr 2026-12-17)
+- ✔️ Dnes to nedělá nikdo; chce se tomu věnovat **Petr**.
+- ✔️ Představa: Claude shrne komentáře, na které stojí za to odpovědět, a navrhne odpovědi; Petr schválí a odešle. Méně důležité Petr jen olajkuje.
+- ⚠️ Technické omezení: Metricool MCP komentáře **neumí číst ani odpovídat** (help.metricool.com). Inbox v Metricoolu umí odpovídat ručně (bez lajkování, bez notifikací). Přímé čtení přes Meta Graph API je náročné.
+- 🟡 Prakticky: Petr jednou týdně zkopíruje / nascreenuje komentáře a zprávy, Claude připraví shrnutí a návrhy odpovědí, Petr je odešle a olajkuje ručně.
