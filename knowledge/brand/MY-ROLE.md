@@ -23,5 +23,5 @@ description: Co Petr ve firmě dělá, co chce automatizovat, kdo schvaluje. Čt
 - Důsledek: výstup social media agenta = 14denní plán ve formátu, který jde do Google Sheetu (téma, text, náhled grafiky).
 
 ## K upřesnění
-- ❓ Kdo je nadřízený (jméno/role) – zatím nezjišťováno.
+- ✔️ Nadřízený = **Radomír Němeček**, majitel/jednatel firmy, schvaluje marketing (Petr 2026-12-17). Kromě Petra a něj se marketingu nikdo soustavně nevěnuje.
 - ❓ Petr mluvil v minulém čase („dělal jsem“) – zda sociální sítě teď běží, nebo je pauza.
