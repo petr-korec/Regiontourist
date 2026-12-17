@@ -25,7 +25,8 @@ pro agenty, vlastní skilly a znalostní bázi.
 4. Obecné znalosti
 
 ## Struktura
-- `.claude/agents/` – specializovaní agenti (zatím žádný)
+- `.claude/agents/` – specializovaní agenti (social-media-manager)
+- `templates/social/` – grafické šablony carouselů (HTML/CSS → PNG)
 - `.claude/skills/` – skilly, které nejsou na účtu claude.ai, a vlastní skilly Regiontourist; obecné skilly
   z účtu claude.ai sem nekopírovat (přehled: `docs/SKILLS-INVENTORY.md`)
 - `knowledge/brand/` – sdílené znalosti značky (plní se po onboardingu)
