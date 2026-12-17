@@ -45,6 +45,7 @@ Značení: ✅ ověřeno z veřejného zdroje · 🟡 hypotéza (moje, nepotvrze
 - ⚠️ Rozpor: hlavní hodnota = rezervace, ale rezervace se neměří. Bez toho nepůjde říct, co přinášejí sociální sítě. Řešit ve fázi analytiky (konverze v GA4, UTM).
 
 ## K potvrzení s Petrem
+Otázky pro nadřízeného: `knowledge/OPEN-QUESTIONS.md`.
 - ❓ Přibližné podíly příjmů (prezentace vs. rezervační systém vs. jiné).
 - ❓ Petrova role a odpovědnost.
 
