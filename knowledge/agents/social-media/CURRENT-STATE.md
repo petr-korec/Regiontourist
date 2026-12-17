@@ -45,3 +45,9 @@ description: Výsledky onboardingu sociálních sítí (fáze 8). Čti před ná
 - ✔️ Představa: Claude shrne komentáře, na které stojí za to odpovědět, a navrhne odpovědi; Petr schválí a odešle. Méně důležité Petr jen olajkuje.
 - ⚠️ Technické omezení: Metricool MCP komentáře **neumí číst ani odpovídat** (help.metricool.com). Inbox v Metricoolu umí odpovídat ručně (bez lajkování, bez notifikací). Přímé čtení přes Meta Graph API je náročné.
 - 🟡 Prakticky: Petr jednou týdně zkopíruje / nascreenuje komentáře a zprávy, Claude připraví shrnutí a návrhy odpovědí, Petr je odešle a olajkuje ručně.
+
+## Obsahové pilíře (schváleno Petrem 2026-12-17)
+1. **Tipy na výlety** – carousely typu „TOP 5 …“, hlavně IG.
+2. **Výlet + kde se vyspat** – konkrétní výlet a ubytování v okolí z portálu.
+3. **Ubytování** – 2× týdně na FB.
+4. **Sezónní tipy a akce** – trhy, svátky, prázdniny; 4–6 týdnů předem.
