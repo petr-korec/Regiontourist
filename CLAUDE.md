@@ -14,6 +14,10 @@ pro agenty, vlastní skilly a znalostní bázi.
 - Bez výslovného Petrova souhlasu: nic nepublikuj, neodesílej externí komunikaci,
   neaktivuj placené služby, neměň rozpočty, nemaž data, nepřepisuj konfigurace.
 
+## Pravidla značky (trvalá)
+- Fotky: primárně z webu regiontourist.cz. Od 2026-12-17 (Petr) i volně licencované zdroje: Wikimedia Commons (CC BY, CC BY-SA, CC0, s uvedením autora a licence), Unsplash, Pexels. Ne licence NC/ND. Zdroj, autora a licenci zapsat ke každé fotce. U ubytování smí cizí fotka ukazovat jen okolí nebo region, nikdy se nesmí vydávat za samotné ubytování (autenticita). AI obrázky zatím ne.
+  Detail a další pravidla: `knowledge/brand/`.
+
 ## Hierarchie zdrojů
 1. Petrovo zadání a schválená pravidla značky
 2. Ověřené externí skilly (na účtu claude.ai)
@@ -21,7 +25,8 @@ pro agenty, vlastní skilly a znalostní bázi.
 4. Obecné znalosti
 
 ## Struktura
-- `.claude/agents/` – specializovaní agenti (zatím žádný)
+- `.claude/agents/` – specializovaní agenti (social-media-manager)
+- `templates/social/` – grafické šablony carouselů (HTML/CSS → PNG)
 - `.claude/skills/` – skilly, které nejsou na účtu claude.ai, a vlastní skilly Regiontourist; obecné skilly
   z účtu claude.ai sem nekopírovat (přehled: `docs/SKILLS-INVENTORY.md`)
 - `knowledge/brand/` – sdílené znalosti značky (plní se po onboardingu)

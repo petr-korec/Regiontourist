@@ -1,0 +1,4 @@
+{"variant":"b","slides":[
+{"type":"cover","photo":"PHOTOS_DIR/cap11.jpg","focus":"50% 40%","kicker":"Tipy na výlet","title":"<span>5 rozhleden,</span><br><span>které stojí</span><br><span>za výšlap</span>","sub":"Otevřené celý rok. A kde se pak vyspat."},
+{"type":"place","photo":"PHOTOS_DIR/cap13.jpg","focus":"60% 50%","num":1,"title":"Rozhledna Čáp","loc":"📍 Adršpašsko-teplické skály","facts":["Otevřená celoročně, kdykoli","Z obce Skály 1 km po zelené"]},
+{"type":"cta","photo":"PHOTOS_DIR/cap14.jpg","focus":"55% 50%","title":"Kterou si přidáš do plánu?","sub":"Ulož si výběr, ať ho máš po ruce.","link":"Ubytování v okolí → regiontourist.cz"}]}
