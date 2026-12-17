@@ -33,3 +33,9 @@ description: Výsledky onboardingu sociálních sítí (fáze 8). Čti před ná
 
 ## Publikování
 - ✔️ Cíl: automatické plánování (Metricool), viz `decisions/2026-12-17-publikovani.md`. Zatím ručně v Meta Business Suite.
+
+## Schvalovací workflow (schváleno Petrem 2026-12-17)
+1. Claude připraví 14denní plán (texty + grafika) do Google Sheetu a obrázky na Disk.
+2. **Radek** schválí témata a texty v tabulce.
+3. Claude nahraje příspěvky do Metricoolu jako **koncepty ke schválení**.
+4. **Petr** jedním kliknutím potvrdí naplánování. Bez Petrova potvrzení nic nevyjde.
