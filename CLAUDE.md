@@ -22,8 +22,8 @@ pro agenty, vlastní skilly a znalostní bázi.
 
 ## Struktura
 - `.claude/agents/` – specializovaní agenti (zatím žádný)
-- `.claude/skills/` – jen skilly specifické pro Regiontourist; obecné skilly
-  žijí na účtu claude.ai, nekopírovat je sem
+- `.claude/skills/` – skilly, které nejsou na účtu claude.ai, a vlastní skilly Regiontourist; obecné skilly
+  z účtu claude.ai sem nekopírovat (přehled: `docs/SKILLS-INVENTORY.md`)
 - `knowledge/brand/` – sdílené znalosti značky (plní se po onboardingu)
 - `knowledge/agents/` – znalosti jednotlivých agentů
 - `decisions/` – zaznamenaná rozhodnutí
