@@ -15,3 +15,8 @@ description: Výsledky onboardingu sociálních sítí (fáze 8). Čti před ná
 - ✔️ Rozdělení rolí sedí: Facebook = ubytování s odkazem na web, Instagram = inspirace (carousely, Reels).
 - ✔️ **Pozorování Petra:** na Facebooku mají posty doporučující **ubytování velmi malou odezvu**, posty o **výletech** lidi oslovují výrazně víc. (Zatím bez čísel – ověřit v datech.)
 - 🟡 Důsledek: **vést výletem / zážitkem, ubytování přidat jako tip v okolí** („kde se vyspat“). Samostatné posty o ubytování omezit na obchodní bonus pro partnery.
+
+## Rozdělení práce (Petr 2026-12-17)
+- ✔️ **Videa natáčí i stříhá Radek (Radomír) a tak to zůstane.** Agent je netvoří.
+- ✔️ Rozsah agenta (zatím): **statické posty** – fotopříspěvky, carousely, případně stories.
+- 🟡 Z dat: statické posty musí stát na **výletové inspiraci** (carousely, tipy na výlety s ubytováním v okolí), ne na samotném ubytování.
