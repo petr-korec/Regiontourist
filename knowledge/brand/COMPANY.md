@@ -35,6 +35,10 @@ Značení: ✅ ověřeno z veřejného zdroje · 🟡 hypotéza (moje, nepotvrze
 - 🟡 Marketing tedy má dvě publika: hosty (B2C, návštěvnost a poptávky) a ubytovatele/zážitkáře (B2B, akvizice a udržení partnerů).
 - 🟡 Poměr nabídek (970 ubytování vs. 41 zážitků) naznačuje, že zážitky jsou zatím okrajový segment.
 
+## Cíle
+- ✔️ 2026-12-17: Hlavní obchodní cíl na rok 2027 = víc platících partnerů; návštěvnost portálu je prostředek.
+- ⚠️ Konkrétní číselný cíl (počet partnerů, tržby) firma podle Petra nemá. Bez něj nepůjde měřit, jestli marketing funguje. Navrhnout měřitelný cíl později.
+
 ## K potvrzení s Petrem
 - ❓ Přibližné podíly příjmů (prezentace vs. rezervační systém vs. jiné).
 - ❓ Petrova role a odpovědnost.
