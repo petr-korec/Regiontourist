@@ -35,6 +35,12 @@ Značení: ✅ ověřeno z veřejného zdroje · 🟡 hypotéza (moje, nepotvrze
 - 🟡 Marketing tedy má dvě publika: hosty (B2C, návštěvnost a poptávky) a ubytovatele/zážitkáře (B2B, akvizice a udržení partnerů).
 - 🟡 Poměr nabídek (970 ubytování vs. 41 zážitků) naznačuje, že zážitky jsou zatím okrajový segment.
 
+## Pozicování a vize
+- ✔️ 2026-12-17: Výhoda pro hosta (Petr): přímý kontakt s ubytovatelem a výhodnější cena bez provize je „jedna část“.
+- ✔️ Vize: rozvíjet portál tak, aby si host **naplánoval celou dovolenou na jednom místě** – ubytování + turistická místa v okolí + zážitky.
+- 🟡 Z toho plyne pro obsah: propojovat ubytování s tipy a zážitky v okolí (ne jen samotné ubytování).
+- ❓ Zda nějaká funkce plánování dovolené už existuje (na webu je jen „Můj výběr“) – neověřeno.
+
 ## Cíle
 - ✔️ 2026-12-17: Hlavní obchodní cíl na rok 2027 = víc platících partnerů; návštěvnost portálu je prostředek.
 - ⚠️ Konkrétní číselný cíl (počet partnerů, tržby) firma podle Petra nemá. Bez něj nepůjde měřit, jestli marketing funguje. Navrhnout měřitelný cíl později.
