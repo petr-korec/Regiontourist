@@ -1,0 +1,44 @@
+---
+name: Regiontourist – firma a obchodní model
+description: Co je Regiontourist.cz, kdo ho provozuje, jak vydělává. Čti před každou strategickou prací.
+---
+
+# Regiontourist – firma a obchodní model
+
+Stav: **rozpracováno, onboarding probíhá** (zahájen 2026-12-17).
+Značení: ✅ ověřeno z veřejného zdroje · 🟡 hypotéza (moje, nepotvrzená) · ❓ čeká na Petra · ✔️ potvrdil Petr
+
+## Ověřená fakta z veřejných zdrojů (2026-12-17)
+
+### Provozovatel
+- ✅ Region-tour.cz, s.r.o., IČ 28779274, Piletická 486, Hradec Králové; OR KS Hradec Králové C 26882. Zdroj: regiontourist.cz/kontakt
+- ✅ Kancelář: Hoděšovice 16, Býšť (Po–Pá 8–17). Telefon +420 608 608 677.
+- ✅ Kontaktní osoba na webu: Radomír Němeček (funkce neuvedena).
+- ✅ Web vyrobila agentura Effecto Creatives (patička).
+
+### Produkt pro návštěvníky (B2C)
+- ✅ Claim: „Zažijte Českou republiku“. Jen česká jazyková verze.
+- ✅ Sekce a objem (stav webu 2026-12-17): Ubytování ~970 nabídek, Co podniknout ~2 292 tipů, Zážitky ~41, Magazín ~25 článků, 22 regionů ČR + Bavorsko (ubytování).
+- ✅ Filtry ubytování: rodiny s dětmi, wellness, se psem, luxusní, levné. Funkce „Můj výběr“.
+- ✅ Sociální sítě: Facebook /regiontourist, Instagram @regiontourist, YouTube kanál.
+
+### Produkt pro partnery (B2B)
+- ✅ Stránky „Pro ubytovatele“ a „Pro zážitkáře“: žádné provize, 3 měsíce zdarma, nezávazná spolupráce, pomoc s webem, obchodem a marketingem. Ceník prezentace na portálu na webu není.
+- ✅ Tvrzení webu: v hlavní sezóně přes 260 000 návštěvníků měsíčně (nezávisle neověřeno).
+- ✅ Reference: hotel U Zeleného stromu (12+ let), Čapkův statek (10+ let).
+- ✅ Rezervační systém: od 165 Kč/měs. nebo 1 980 Kč/rok bez DPH podle počtu pokojů, bez provizí, formulář na web ubytovatele, jedna administrace, iCal synchronizace s Booking.com, Airbnb, e-chalupy.cz, záloha přes QR platbu.
+- ✅ Pokladní systém = partnerský produkt Elementary POS (cizí, ne vlastní).
+- ✅ „Pro redaktory“: hledají externí autory (rodiny s dětmi, cyklistika, výlety, kavárenský a relaxační turismus), odměna neuvedena.
+
+## Hypotézy (nepotvrzené)
+- 🟡 Hlavní příjem = předplatné partnerů za prezentaci na portálu (po 3 měsících zdarma) + předplatné rezervačního systému. Portál pro hosty je „výloha“, která partnerům dodává poptávku.
+- 🟡 Marketing tedy má dvě publika: hosty (B2C, návštěvnost a poptávky) a ubytovatele/zážitkáře (B2B, akvizice a udržení partnerů).
+- 🟡 Poměr nabídek (970 ubytování vs. 41 zážitků) naznačuje, že zážitky jsou zatím okrajový segment.
+
+## K potvrzení s Petrem
+- ❓ Skutečný zdroj příjmů a jeho podíly.
+- ❓ Kdo je hlavní zákazník marketingu (B2C, B2B, obojí).
+- ❓ Petrova role a odpovědnost.
+
+## Potvrzeno Petrem
+_(zatím nic)_
