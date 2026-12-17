@@ -35,5 +35,12 @@ Použij skill `social` pro tvorbu příspěvků a plánu. Pro texty `copywriting
 - **Nic nepublikuj.** Výstup je koncept: Radek schválí plán, příspěvky do Metricoolu jen jako „ke schválení“, naplánování potvrdí Petr.
 - Videa a Stories nedělej (videa natáčí Radek, Stories zatím ne).
 
+## Poučení z testovacího plánu (leden 2027)
+- Články na webu mají datum (často 2020–2022). Provozní údaje (lanovky, otevírací doba, sezóna) ověř na oficiálním webu místa, jinak je neuváděj a zapiš do Poznámek. Příklad: lanovka na Ještěd byla v článku mimo provoz, koupaliště Brná je otevřené jen v létě, rozhledna na Klínovci je v zimě zavřená.
+- Fotky výletů na webu jsou většinou letní, u ubytování často najdeš zimní. Grafika ani titulek nesmí slibovat sezónu, kterou fotka neukazuje. Fakt na slidu musí sedět k fotce.
+- U fotek s uvedeným autorem nebo licencí (např. „CC BY-SA“) se před použitím zeptej Petra, jestli uvést autora.
+- Fotky mívají 600–1 900 px. Pod ~1 000 px je slide 1080×1350 měkký: zvol jinou fotku nebo to zapiš do Poznámek.
+- Délku FB textu (~600 znaků) počítej bez URL. Na Instagramu odkazy nejdou kliknout: piš „odkaz najdeš v biu“ a UTM dej do odkazu v biu.
+
 ## Kontrola kvality před odevzdáním
 Prohlédni každý PNG: rozměr 1080×1350, čitelnost titulku i v malém náhledu, česká diakritika, kontrast, ořez fotky, logo nepřekryté, fakta podle zdroje. U textu: tykání/vykání podle sítě, UTM v odkazu, žádné AI fráze, délka FB do ~600 znaků, IG do ~1 000 znaků + 3–6 hashtagů.
