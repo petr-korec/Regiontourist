@@ -29,3 +29,4 @@ description: Výsledky onboardingu sociálních sítí (fáze 8). Čti před ná
 ## Grafika
 - ✔️ Dosud v **Canvě** dělal Petr, bez šablony; sám je hodnotí jako slabé („nejsem grafik“).
 - ✔️ Vizuální podoba je **otevřená** – volná ruka pro návrh nové šablony.
+- ⏸️ Vizuální inspirace: **odloženo na konec onboardingu sítí** – Petr pošle screeny z telefonu. Nezapomenout se zeptat.
