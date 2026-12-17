@@ -50,6 +50,10 @@ Značení: ✅ ověřeno z veřejného zdroje · 🟡 hypotéza (moje, nepotvrze
 - ✔️ Neorganizovaná práce: nikdo nemá přesně vymezenou pozici, každý dělá trochu všeho, věci se nedotahují.
 - 🟡 Automatizace pomůže s časem, ale nevyřeší nejasné role. Pro sítě a linkbuilding je potřeba jasný vlastník (Petr) a pevný proces s termíny.
 
+## Rozpočet (Petr 2026-12-17)
+- ✔️ Pevný měsíční rozpočet na nástroje a reklamu není. Placený nástroj nebo službu nadřízený podle Petra podpoří, když dává smysl.
+- Pravidlo pro návrhy: každý placený nástroj předkládat s cenou a konkrétním přínosem; nic neaktivovat bez souhlasu.
+
 ## Měření (stav 2026-12-17)
 - ✔️ Počet rezervací a poptávek z portálu Petr nezná, přehled je omezený a dohledatelný jen pracně. Petr to zatím nevnímá jako prioritu.
 - ✔️ GA4 by mělo měřit aspoň základní zdroje návštěvnosti (neověřeno).
