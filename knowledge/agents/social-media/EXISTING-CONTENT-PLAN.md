@@ -13,7 +13,8 @@ Zdroj: Google Sheet „Content plan - Regiontourist“ (Drive ID 1Sw5DX0kUq0-PDc
 - Poslední list 2.–15. 11. 2026 ve stavu „K odsouhlasení“; novější plán nenalezen (sítě zřejmě od poloviny listopadu stojí – ověřit).
 
 ## Typy postů (pozorováno)
-- **N. Ubytko** a **S. Ubytko** – prezentace konkrétního ubytování (FB). Význam zkratek ❓ (nové / stávající partner?).
+- **N. Ubytko** (nové ubytování) a **S. Ubytko** (staré ubytování) – prezentace konkrétního ubytování (FB). Petr 2026-12-17: rozlišovat **nemusíme**, stačí jeden typ „Ubytování“.
+- Posty o ubytování partnerům **nejsou slíbené** jako součást předplatného. Používají se jako **bonus při získávání partnera** (obchodní nástroj), ne jako závazek.
 - **Zážitek**, **Výlet** – FB + IG.
 - **Carousel** – IG, formát „TOP 5 …“ (rozhledny, rašeliniště, kamenné kuriozity, podzemí), titulka + 5 slidů + CTA „Ulož si výběr“.
 - Frekvence: zhruba 1 post denně napříč FB a IG.
