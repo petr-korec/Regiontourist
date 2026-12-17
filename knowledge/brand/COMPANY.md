@@ -36,9 +36,8 @@ Značení: ✅ ověřeno z veřejného zdroje · 🟡 hypotéza (moje, nepotvrze
 - 🟡 Poměr nabídek (970 ubytování vs. 41 zážitků) naznačuje, že zážitky jsou zatím okrajový segment.
 
 ## K potvrzení s Petrem
-- ❓ Skutečný zdroj příjmů a jeho podíly.
-- ❓ Kdo je hlavní zákazník marketingu (B2C, B2B, obojí).
+- ❓ Přibližné podíly příjmů (prezentace vs. rezervační systém vs. jiné).
 - ❓ Petrova role a odpovědnost.
 
 ## Potvrzeno Petrem
-_(zatím nic)_
+- ✔️ 2026-12-17: Hlavní příjem je B2B předplatné ubytovatelů a zážitkářů. Marketing primárně přivádí hosty (B2C), protože návštěvnost je produkt prodávaný partnerům. Akvizice partnerů je druhotný cíl.
