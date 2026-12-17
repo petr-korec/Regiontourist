@@ -45,6 +45,11 @@ Značení: ✅ ověřeno z veřejného zdroje · 🟡 hypotéza (moje, nepotvrze
 - ✔️ 2026-12-17: Hlavní obchodní cíl na rok 2027 = víc platících partnerů; návštěvnost portálu je prostředek.
 - ⚠️ Konkrétní číselný cíl (počet partnerů, tržby) firma podle Petra nemá. Bez něj nepůjde měřit, jestli marketing funguje. Navrhnout měřitelný cíl později.
 
+## Největší problémy (Petr 2026-12-17)
+- ✔️ Nedostatek času na marketing.
+- ✔️ Neorganizovaná práce: nikdo nemá přesně vymezenou pozici, každý dělá trochu všeho, věci se nedotahují.
+- 🟡 Automatizace pomůže s časem, ale nevyřeší nejasné role. Pro sítě a linkbuilding je potřeba jasný vlastník (Petr) a pevný proces s termíny.
+
 ## Měření (stav 2026-12-17)
 - ✔️ Počet rezervací a poptávek z portálu Petr nezná, přehled je omezený a dohledatelný jen pracně. Petr to zatím nevnímá jako prioritu.
 - ✔️ GA4 by mělo měřit aspoň základní zdroje návštěvnosti (neověřeno).
