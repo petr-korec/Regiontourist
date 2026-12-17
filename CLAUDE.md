@@ -15,7 +15,7 @@ pro agenty, vlastní skilly a znalostní bázi.
   neaktivuj placené služby, neměň rozpočty, nemaž data, nepřepisuj konfigurace.
 
 ## Pravidla značky (trvalá)
-- Fotky: jen z webu regiontourist.cz (tam máme oprávnění). Jiné zdroje jen s Petrovým souhlasem.
+- Fotky: primárně z webu regiontourist.cz. Od 2026-12-17 (Petr) i volně licencované zdroje: Wikimedia Commons (CC BY, CC BY-SA, CC0, s uvedením autora a licence), Unsplash, Pexels. Ne licence NC/ND. Zdroj, autora a licenci zapsat ke každé fotce. U ubytování smí cizí fotka ukazovat jen okolí nebo region, nikdy se nesmí vydávat za samotné ubytování (autenticita). AI obrázky zatím ne.
   Detail a další pravidla: `knowledge/brand/`.
 
 ## Hierarchie zdrojů

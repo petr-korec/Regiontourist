@@ -57,7 +57,7 @@ Značení: ✅ ověřeno z veřejného zdroje · 🟡 hypotéza (moje, nepotvrze
 
 ## Práva k fotkám (Petr 2026-12-17)
 - ✔️ Všechny fotky, které jsou na webu regiontourist.cz, smíme používat na sociálních sítích (včetně grafiky z nich).
-- 🔒 **TRVALÉ PRAVIDLO:** používat **jen fotky z webu regiontourist.cz**, kde firma má oprávnění. Žádné fotky odjinud (weby ubytovatelů, Google, sociální sítě, fotobanky) bez výslovného souhlasu Petra.
+- 🔒 **TRVALÉ PRAVIDLO (upraveno 2026-12-17):** Fotky: primárně z webu regiontourist.cz. Od 2026-12-17 (Petr) i volně licencované zdroje: Wikimedia Commons (CC BY, CC BY-SA, CC0, s uvedením autora a licence), Unsplash, Pexels. Ne licence NC/ND. Zdroj, autora a licenci zapsat ke každé fotce. U ubytování smí cizí fotka ukazovat jen okolí nebo region, nikdy se nesmí vydávat za samotné ubytování (autenticita). AI obrázky zatím ne. Weby ubytovatelů, Google a sociální sítě dál ne.
 - ❓ AI generované obrázky (např. pozadí, ilustrace) – zatím nerozhodnuto, nepoužívat bez souhlasu.
 - Zásada z Petrova zadání: zachovat autenticitu fotek, nevytvářet nepravdivé vizuální reprezentace ubytování a zážitků.
 

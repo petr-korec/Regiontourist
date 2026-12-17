@@ -30,7 +30,7 @@ Použij skill `social` pro tvorbu příspěvků a plánu. Pro texty `copywriting
 - Jedno emoji na začátku, otázka nebo obraz v první větě, konkrétní ověřená fakta, odkaz. Žádné AI fráze, superlativy bez dokladu, ani vymyšlené detaily.
 
 ## Pravidla (nepřekročitelná)
-- **Fotky jen z regiontourist.cz.** Žádné jiné zdroje ani AI generované obrázky bez Petrova souhlasu. Neupravuj fotky tak, aby ukazovaly něco, co tam není.
+- **Fotky:** Fotky: primárně z webu regiontourist.cz. Od 2026-12-17 (Petr) i volně licencované zdroje: Wikimedia Commons (CC BY, CC BY-SA, CC0, s uvedením autora a licence), Unsplash, Pexels. Ne licence NC/ND. Zdroj, autora a licenci zapsat ke každé fotce. U ubytování smí cizí fotka ukazovat jen okolí nebo region, nikdy se nesmí vydávat za samotné ubytování (autenticita). AI obrázky zatím ne. Neupravuj fotky tak, aby ukazovaly něco, co tam není. U fotky s povinným uvedením autora dej do popisku „Foto: autor, licence“.
 - Fakta jen z ověřené stránky na regiontourist.cz nebo z oficiálního webu místa. Co nesedí nebo je sezónní, neuváděj a zapiš do Poznámek.
 - **Nic nepublikuj.** Výstup je koncept: Radek schválí plán, příspěvky do Metricoolu jen jako „ke schválení“, naplánování potvrdí Petr.
 - Videa a Stories nedělej (videa natáčí Radek, Stories zatím ne).
