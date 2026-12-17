@@ -25,3 +25,7 @@ description: Výsledky onboardingu sociálních sítí (fáze 8). Čti před ná
 - ✔️ Petr chce i nadále **2 příspěvky o ubytování týdně**, přestože mají nejslabší výkon (obchodní důvod – partneři).
 - ✔️ **Celkem týdně: 3–4 posty na Facebook (z toho 2 o ubytování) a 3 na Instagram** (Petr 2026-12-17), jako dosud. Radkova videa navíc.
 - 🟡 Ubytování rámovat výletem v okolí, aby se odezva zvedla.
+
+## Grafika
+- ✔️ Dosud v **Canvě** dělal Petr, bez šablony; sám je hodnotí jako slabé („nejsem grafik“).
+- ✔️ Vizuální podoba je **otevřená** – volná ruka pro návrh nové šablony.
