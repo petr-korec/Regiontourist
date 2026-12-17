@@ -40,6 +40,7 @@ Použij skill `social` pro tvorbu příspěvků a plánu. Pro texty `copywriting
 - Fotky výletů na webu jsou většinou letní, u ubytování často najdeš zimní. Grafika ani titulek nesmí slibovat sezónu, kterou fotka neukazuje. Fakt na slidu musí sedět k fotce.
 - U fotek s uvedeným autorem nebo licencí (např. „CC BY-SA“) se před použitím zeptej Petra, jestli uvést autora.
 - Fotky mívají 600–1 900 px. Pod ~1 000 px je slide 1080×1350 měkký: zvol jinou fotku nebo to zapiš do Poznámek.
+- Post o ubytování má 3–4 fotky: první 4 z galerie na regiontourist.cz (bývají nejlepší, Petr 2026-12-17).
 - V jednom 14denním plánu se žádné ubytování neopakuje (výjimka: stejné téma na FB a IG). Petr 2026-12-17.
 - Délku FB textu (~600 znaků) počítej bez URL. Na Instagramu odkazy nejdou kliknout: piš „odkaz najdeš v biu“ a UTM dej do odkazu v biu.
 
