@@ -1,0 +1,14 @@
+/* B – Výrazný: tučné písmo, štítky v barvě značky */
+.shade{background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 25%,rgba(0,0,0,0) 50%,rgba(0,0,0,.75) 100%)}
+.content{bottom:140px}
+.kicker{display:inline-block;background:#9D2B80;font-family:'SansBold';font-size:30px;letter-spacing:3px;text-transform:uppercase;padding:10px 20px;margin-bottom:26px}
+h1{font-family:'Brico';font-size:118px;line-height:1.02;letter-spacing:-2px}
+h1 span,h2 span{background:#fff;color:#2b2b2c;padding:2px 18px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+h1 em{font-style:normal;color:#9D2B80}
+h2{font-family:'Brico';font-size:96px;line-height:1.08;letter-spacing:-1px}
+.sub{font-family:'SansBold';font-size:38px;margin-top:28px}
+.num{display:inline-flex;align-items:center;justify-content:center;width:96px;height:96px;border-radius:50%;background:#9D2B80;font-family:'Brico';font-size:50px;margin-bottom:24px}
+.loc{display:inline-block;margin-top:22px;background:rgba(0,0,0,.55);font-family:'SansBold';font-size:32px;padding:8px 18px}
+.facts{margin-top:22px;font-size:34px;line-height:1.5}
+.facts li::before{content:"✓  ";color:#F4C6E2;font-family:'SansBold'}
+.link{display:inline-block;margin-top:36px;background:#9D2B80;font-family:'SansBold';font-size:34px;padding:14px 26px;border-radius:40px}

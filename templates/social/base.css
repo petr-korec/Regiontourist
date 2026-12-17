@@ -1,0 +1,9 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+.slide{position:relative;width:1080px;height:1350px;background-size:cover;color:#fff;font-family:'Sans',sans-serif}
+.shade{position:absolute;inset:0}
+.logo{position:absolute;top:56px;left:50%;transform:translateX(-50%);height:54px}
+.content{position:absolute;left:80px;right:80px}
+.pager{position:absolute;bottom:48px;right:64px;font-family:'SansBold';font-size:26px;opacity:.85;letter-spacing:2px}
+.facts{list-style:none}
+.cta .shade{background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.2) 35%,rgba(0,0,0,.78) 70%,rgba(0,0,0,.85) 100%)!important}
