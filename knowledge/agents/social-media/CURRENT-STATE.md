@@ -20,3 +20,7 @@ description: Výsledky onboardingu sociálních sítí (fáze 8). Čti před ná
 - ✔️ **Videa natáčí i stříhá Radek (Radomír) a tak to zůstane.** Agent je netvoří.
 - ✔️ Rozsah agenta (zatím): **statické posty** – fotopříspěvky, carousely, případně stories.
 - 🟡 Z dat: statické posty musí stát na **výletové inspiraci** (carousely, tipy na výlety s ubytováním v okolí), ne na samotném ubytování.
+
+## Frekvence
+- ✔️ Petr chce i nadále **2 příspěvky o ubytování týdně**, přestože mají nejslabší výkon (obchodní důvod – partneři).
+- 🟡 Návrh k potvrzení: celkem 5 statických týdně = 2× ubytování (FB) + 1× výletový post (FB) + 2× carousel (IG). Ubytování rámovat výletem v okolí, aby se odezva zvedla.
