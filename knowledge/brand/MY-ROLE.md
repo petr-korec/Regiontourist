@@ -14,6 +14,9 @@ description: Co Petr ve firmě dělá, co chce automatizovat, kdo schvaluje. Čt
 - Každý publikační workflow musí mít krok schválení nadřízeným před publikací.
 - Publikaci Claudem lze zapnout až po Petrově výslovném souhlasu (pravidlo projektu).
 
+## Kapacita (Petr 2026-12-17)
+- Sítě + linkbuilding dohromady: **10–15 hodin týdně**.
+
 ## Schvalovací proces (potvrzeno 2026-12-17)
 - Petr připravoval obsahový plán na **14 dní** v **Google Sheetu**, nadřízený do něj nahlížel a schvaloval.
 - Nadřízený schvaluje hlavně **témata a texty**; grafiku nechává převážně na Petrovi.
