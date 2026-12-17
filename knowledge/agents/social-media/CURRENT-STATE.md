@@ -10,3 +10,8 @@ description: Výsledky onboardingu sociálních sítí (fáze 8). Čti před ná
 
 ## Platformy
 - ✔️ Jen **Facebook a Instagram** (Petr 2026-12-17). YouTube ani TikTok ne.
+
+## Role sítí a co funguje
+- ✔️ Rozdělení rolí sedí: Facebook = ubytování s odkazem na web, Instagram = inspirace (carousely, Reels).
+- ✔️ **Pozorování Petra:** na Facebooku mají posty doporučující **ubytování velmi malou odezvu**, posty o **výletech** lidi oslovují výrazně víc. (Zatím bez čísel – ověřit v datech.)
+- 🟡 Důsledek: **vést výletem / zážitkem, ubytování přidat jako tip v okolí** („kde se vyspat“). Samostatné posty o ubytování omezit na obchodní bonus pro partnery.
