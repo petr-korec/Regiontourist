@@ -51,3 +51,9 @@ description: Výsledky onboardingu sociálních sítí (fáze 8). Čti před ná
 2. **Výlet + kde se vyspat** – konkrétní výlet a ubytování v okolí z portálu.
 3. **Ubytování** – 2× týdně na FB.
 4. **Sezónní tipy a akce** – trhy, svátky, prázdniny; 4–6 týdnů předem.
+
+## Stories
+- ✔️ Zatím **vynechat** (Petr 2026-12-17).
+
+## Měření
+- Ke každému odkazu na regiontourist.cz přidávat UTM parametry (utm_source=facebook/instagram, utm_medium=social, utm_campaign=<období plánu>), aby šlo kliknutí ze sítí měřit v GA4.
