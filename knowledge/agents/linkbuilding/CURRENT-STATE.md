@@ -16,3 +16,4 @@ Značení: ✅ ověřeno · ✔️ potvrdil Petr · 🟡 návrh · ❓ otevřen�
 
 ## Otázky a odpovědi
 1. **Regionální weby jako protiodkaz** – ✔️ Ano (Petr 2026-12-17). Radkových ~27 regionálních a atrakčních webů (region-krkonose.cz, region-ceskesvycarsko.cz…) smí agent nabízet při výměnách, ale jen při tematické shodě se stránkou partnera a s limitem pár odkazů na jeden web, aby to nepůsobilo jako síť na odkazy.
+2. **Proč se od 10/2025 neoslovuje** – ✔️ Nebyl čas (Petr 2026-12-17). Nejde o neúspěch metody. 🟡 První krok agenta: navázat na 30 rozpracovaných kontaktů („dořešit“, „jednání“).
