@@ -30,3 +30,6 @@ description: Výsledky onboardingu sociálních sítí (fáze 8). Čti před ná
 - ✔️ Dosud v **Canvě** dělal Petr, bez šablony; sám je hodnotí jako slabé („nejsem grafik“).
 - ✔️ Vizuální podoba je **otevřená** – volná ruka pro návrh nové šablony.
 - ⏸️ Vizuální inspirace: **odloženo na konec onboardingu sítí** – Petr pošle screeny z telefonu. Nezapomenout se zeptat.
+
+## Publikování
+- ✔️ Cíl: automatické plánování (Metricool), viz `decisions/2026-12-17-publikovani.md`. Zatím ručně v Meta Business Suite.
