@@ -1,6 +1,6 @@
 # Šablony pro sociální sítě (HTML/CSS → PNG)
 
-Carousely 1080×1350 (IG/FB 4:5). Dvě varianty ke schválení Petrem (2026-12-17):
+Carousely 1080×1350 (IG/FB 4:5). Petr 2026-12-17 vybral **variantu B** (viz decisions/2026-12-17-sablona.md). Varianty:
 - **A – Editorial** (`variant-a.css`): patkové písmo Gloock, titulek na středu, klidný přechod.
 - **B – Výrazný** (`variant-b.css`): Bricolage Grotesque Bold, bílé štítky za titulkem, akcent v barvě značky.
 
