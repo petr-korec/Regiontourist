@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+*.key
+node_modules/
+out/
+renders/
+media/
+*.mp4
+*.mov
+.claude/settings.local.json
