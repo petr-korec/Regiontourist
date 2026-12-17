@@ -12,6 +12,7 @@ Značení v dokumentech: ✅ ověřeno z veřejného zdroje · ✔️ potvrdil P
 
 ## Agenti – `agents/`
 - `social-media/EXISTING-CONTENT-PLAN.md` – dosavadní obsahový plán FB/IG
+- `social-media/` – CURRENT-STATE, FB- a IG-PERFORMANCE-2026, VISUAL-INSPIRATION, AGENT-PROPOSAL
 - `linkbuilding/EXISTING-LINKBUILDING.md` – dosavadní linkbuilding a strategie
 
 ## Otevřené otázky pro nadřízeného
