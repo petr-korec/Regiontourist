@@ -17,4 +17,4 @@ Seznam vzniká při onboardingu. Odpověď stačí doplnit pod otázku nebo ji �
 - [ ] Měří se rezervace v Google Analytics jako konverze?
 
 ## Konkurence
-- [ ] Koho firma považuje za hlavní konkurenty o hosty a o platící ubytovatele? (můj neověřený odhad: e-chalupy.cz, Booking.com, Kudy z nudy)
+- [x] Hlavní konkurenti – Petr odpověděl sám 2026-12-17, viz `brand/COMPETITORS.md`.
