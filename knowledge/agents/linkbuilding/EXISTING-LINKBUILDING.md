@@ -22,6 +22,9 @@ Petr 2026-12-17: linkbuilding se dělal, vše je vedené ve velké tabulce na Di
 - Sloupce: oblast, web, linkbuilder, kontakt, datum, osloveno, stav, druh, poznámky, DR, zdrojová URL, anchor, typ, destinace, region, protiodkaz z našeho webu (anchor, destinace). Měsíční počty za 2024 (bloky 41 a 10 – význam neověřen).
 - List „List 2“: katalog ~600 webů s cenami placených článků (např. denik.cz 1 848 Kč, recepty.cz 23 100 Kč bez DPH) – zřejmě export z marketplace, vyhodnocení placených odkazů.
 
+## Strategie (Petr 2026-12-17)
+- Preferuje **výměny odkazů**. Placené články nevylučuje, ale jen když opravdu dávají smysl, jako **extra nad rámec**.
+- Doporučení Clauda (přijato): k výměnám přidat odkazy od partnerů; placené odkazy označit (rel="sponsored"), jinak riziko postihu od Googlu.
+
 ## Otevřené
 - ❓ Proč evidence od října 2025 neroste (pauza?).
-- ❓ Zda se kupovaly placené články, nebo jen výměny.
