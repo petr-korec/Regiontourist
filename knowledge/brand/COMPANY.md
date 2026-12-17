@@ -52,6 +52,8 @@ Značení: ✅ ověřeno z veřejného zdroje · 🟡 hypotéza (moje, nepotvrze
 
 ## Práva k fotkám (Petr 2026-12-17)
 - ✔️ Všechny fotky, které jsou na webu regiontourist.cz, smíme používat na sociálních sítích (včetně grafiky z nich).
+- 🔒 **TRVALÉ PRAVIDLO:** používat **jen fotky z webu regiontourist.cz**, kde firma má oprávnění. Žádné fotky odjinud (weby ubytovatelů, Google, sociální sítě, fotobanky) bez výslovného souhlasu Petra.
+- ❓ AI generované obrázky (např. pozadí, ilustrace) – zatím nerozhodnuto, nepoužívat bez souhlasu.
 - Zásada z Petrova zadání: zachovat autenticitu fotek, nevytvářet nepravdivé vizuální reprezentace ubytování a zážitků.
 
 ## Rozpočet (Petr 2026-12-17)

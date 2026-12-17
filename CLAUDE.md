@@ -14,6 +14,10 @@ pro agenty, vlastní skilly a znalostní bázi.
 - Bez výslovného Petrova souhlasu: nic nepublikuj, neodesílej externí komunikaci,
   neaktivuj placené služby, neměň rozpočty, nemaž data, nepřepisuj konfigurace.
 
+## Pravidla značky (trvalá)
+- Fotky: jen z webu regiontourist.cz (tam máme oprávnění). Jiné zdroje jen s Petrovým souhlasem.
+  Detail a další pravidla: `knowledge/brand/`.
+
 ## Hierarchie zdrojů
 1. Petrovo zadání a schválená pravidla značky
 2. Ověřené externí skilly (na účtu claude.ai)
