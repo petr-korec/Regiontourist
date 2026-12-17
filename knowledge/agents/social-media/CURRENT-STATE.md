@@ -57,3 +57,6 @@ description: Výsledky onboardingu sociálních sítí (fáze 8). Čti před ná
 
 ## Měření
 - Ke každému odkazu na regiontourist.cz přidávat UTM parametry (utm_source=facebook/instagram, utm_medium=social, utm_campaign=<období plánu>), aby šlo kliknutí ze sítí měřit v GA4.
+
+## Foto-Reels
+- ✔️ Petr 2026-12-17: **jako test klidně zkusit** (krátké video z fotek z webu + titulky). Až po spuštění šablon a plánování, 2–4 týdny, vyhodnotit proti statickým postům.
