@@ -50,6 +50,10 @@ Značení: ✅ ověřeno z veřejného zdroje · 🟡 hypotéza (moje, nepotvrze
 - ✔️ Neorganizovaná práce: nikdo nemá přesně vymezenou pozici, každý dělá trochu všeho, věci se nedotahují.
 - 🟡 Automatizace pomůže s časem, ale nevyřeší nejasné role. Pro sítě a linkbuilding je potřeba jasný vlastník (Petr) a pevný proces s termíny.
 
+## Práva k fotkám (Petr 2026-12-17)
+- ✔️ Všechny fotky, které jsou na webu regiontourist.cz, smíme používat na sociálních sítích (včetně grafiky z nich).
+- Zásada z Petrova zadání: zachovat autenticitu fotek, nevytvářet nepravdivé vizuální reprezentace ubytování a zážitků.
+
 ## Rozpočet (Petr 2026-12-17)
 - ✔️ Pevný měsíční rozpočet na nástroje a reklamu není. Placený nástroj nebo službu nadřízený podle Petra podpoří, když dává smysl.
 - Pravidlo pro návrhy: každý placený nástroj předkládat s cenou a konkrétním přínosem; nic neaktivovat bez souhlasu.
