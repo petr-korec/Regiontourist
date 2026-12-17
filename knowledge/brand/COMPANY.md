@@ -41,6 +41,11 @@ Značení: ✅ ověřeno z veřejného zdroje · 🟡 hypotéza (moje, nepotvrze
 - 🟡 Z toho plyne pro obsah: propojovat ubytování s tipy a zážitky v okolí (ne jen samotné ubytování).
 - ❓ Zda nějaká funkce plánování dovolené už existuje (na webu je jen „Můj výběr“) – neověřeno.
 
+## Sezónnost (potvrzeno Petrem 2026-12-17)
+- Hlavní sezóna **léto**, rezervace začínají **na jaře**.
+- Druhý vrchol: **Vánoce, Silvestr a jarní prázdniny na horách**.
+- Pravidlo plánování: obsah k sezóně připravovat **4–6 týdnů před vrcholem**.
+
 ## Cíle
 - ✔️ 2026-12-17: Hlavní obchodní cíl na rok 2027 = víc platících partnerů; návštěvnost portálu je prostředek.
 - ⚠️ Konkrétní číselný cíl (počet partnerů, tržby) firma podle Petra nemá. Bez něj nepůjde měřit, jestli marketing funguje. Navrhnout měřitelný cíl později.
