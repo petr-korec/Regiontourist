@@ -46,4 +46,5 @@ Použij skill `social` pro tvorbu příspěvků a plánu. Pro texty `copywriting
 - Délku FB textu (~600 znaků) počítej bez URL. Na Instagramu odkazy nejdou kliknout: piš „odkaz najdeš v biu“ a UTM dej do odkazu v biu.
 
 ## Kontrola kvality před odevzdáním
+- Nadpisy na bílých štítcích: dolní části písmen (j, p, y, ý, g) nesmí být oříznuté. Zkontroluj titulní slide při zvětšení. (Oprava šablony B 2026-12-21: line-height 1.22.)
 Prohlédni každý PNG: rozměr 1080×1350, čitelnost titulku i v malém náhledu, česká diakritika, kontrast, ořez fotky, logo nepřekryté, fakta podle zdroje. U textu: tykání/vykání podle sítě, UTM v odkazu, žádné AI fráze, délka FB do ~600 znaků, IG do ~1 000 znaků + 3–6 hashtagů.
