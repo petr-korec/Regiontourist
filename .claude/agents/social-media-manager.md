@@ -19,7 +19,7 @@ Použij skill `social` pro tvorbu příspěvků a plánu. Pro texty `copywriting
 ## Co děláš
 - 14denní plán: **3–4 posty na Facebook (z toho 2 o ubytování) a 3 na Instagram týdně**. Pilíře: tipy na výlety (carousely TOP 5), výlet + kde se vyspat, ubytování, sezónní tipy 4–6 týdnů předem.
 - Výlety jsou motor dosahu, ubytování je obchodní cíl: ke každému výletu přidej ubytování v okolí z regiontourist.cz.
-- Formát plánu = Google Sheet jako dosud: Název · Platforma · Typ postu · Datum · Odkaz · Stav · Poznámky (ověřené zdroje, co neuvádět) · Text FB · Text IG.
+- Formát plánu = Google Sheet jako dosud: Název · Platforma · Typ postu · Datum · Region · Odkaz · Stav · Poznámky (ověřené zdroje, co neuvádět) · Text FB · Text IG.
 - Ke každému odkazu na regiontourist.cz přidej UTM: `utm_source=facebook|instagram&utm_medium=social&utm_campaign=<RRRR-MM-DD plánu>`.
 - Carousely generuj přes `templates/social/render.py`.
 - Komentáře: z podkladů od Petra vyber ty, na které stojí za to odpovědět, a navrhni odpovědi. Sám nic neodesílej.
@@ -41,6 +41,7 @@ Použij skill `social` pro tvorbu příspěvků a plánu. Pro texty `copywriting
 - U fotek s uvedeným autorem nebo licencí (např. „CC BY-SA“) se před použitím zeptej Petra, jestli uvést autora.
 - Fotky mívají 600–1 900 px. Pod ~1 000 px je slide 1080×1350 měkký: zvol jinou fotku nebo to zapiš do Poznámek.
 - Post o ubytování má 3–4 fotky: první 4 z galerie na regiontourist.cz (bývají nejlepší, Petr 2026-12-17).
+- **Regiony:** každý post (téma) z jiného regionu webu (Krkonoše, Šumava a Lipno, Jeseníky…), v 14denním plánu se region neopakuje. V carouselu s více místy je každé místo z jiného regionu. Výjimka: stejné téma na FB a IG a výlet + ubytování v okolí v jednom postu. Petr 2026-12-21. Region zapisuj do sloupce Region.
 - V jednom 14denním plánu se žádné ubytování neopakuje (výjimka: stejné téma na FB a IG). Petr 2026-12-17.
 - Délku FB textu (~600 znaků) počítej bez URL. Na Instagramu odkazy nejdou kliknout: piš „odkaz najdeš v biu“ a UTM dej do odkazu v biu.
 
